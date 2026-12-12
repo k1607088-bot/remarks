@@ -1,19 +1,19 @@
 # Get Quicker — Support Workspace (Remarks Library)
 
-Internal support tool for WorldLink agents.
+Internal support tool for WorldLink agents featuring a one-click remarks library, diagnostic flowcharts, ONU credentials, gaming IPs, and more.
 
 ## Features
 
-- **Remarks Library** — One-click copy of common support remarks (General, No Internet, Account, Slow Speed, NetTV)
+- **Remarks Library** — Click any card to instantly copy the remark
 - **Take Notes** — Session scratchpad
-- **Beacon / Slow Internet Flowcharts** — Interactive diagnostic viewers
-- **ONU Credentials** — Quick copy for Nokia & Huawei gateways
-- **Gaming IPs** — Latency test targets
-- **Quick Links** — Internal portals
+- **Beacon / Slow Internet Flowcharts** — Interactive zoomable viewers
+- **ONU Credentials** — Nokia & Huawei gateway logins
+- **Gaming Server IPs** — For latency testing
+- **Quick Links** — Internal WorldLink portals
 
-## Live Demo
+## Usage
 
-Open `index.html` in any modern browser.
+Open `index.html` in any modern browser. No build step required.
 
 ## License
 
